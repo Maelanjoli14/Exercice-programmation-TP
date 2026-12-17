@@ -1,4 +1,3 @@
-
 #include <stdio.h>
 
 int main(void)
@@ -7,9 +6,15 @@ int main(void)
 
     number = 42;
 
-    while (number <= 1337)
+    while (number <= 1336)
     {
-        printf("%d ", number);
+        printf("%d", number);
+
+        if (number < 1336)
+        {
+            printf(" ");
+        }
+
         number = number + 2;
     }
 
