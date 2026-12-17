@@ -1,13 +1,17 @@
+
 #include <stdio.h>
 
 int main(void)
 {
-    int cote;
+    int number;
 
-    cote = 5;
+    number = 42;
 
-    printf("Perimetre : %d\n", cote * 4);
-    printf("Surface : %d\n", cote * cote);
+    while (number <= 1337)
+    {
+        printf("%d ", number);
+        number = number + 2;
+    }
 
     return 0;
 }

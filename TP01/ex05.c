@@ -1,19 +1,23 @@
+
 #include <stdio.h>
 
 int main(void)
 {
     int number;
+    int i;
+    int total;
 
-    number = 8;
+    number = 4;
+    i = 1;
+    total = 0;
 
-    if (number % 2 == 0)
+    while (i <= number)
     {
-        printf("pair\n");
+        total = total + i;
+        i = i + 1;
     }
-    else
-    {
-        printf("impair\n");
-    }
+
+    printf("%d\n", total);
 
     return 0;
 }

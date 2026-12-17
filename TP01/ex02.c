@@ -1,18 +1,19 @@
 
-#include <stdio.h>
+#include <unistd.h>
 
 int main(void)
 {
-    int a;
-    int b;
+    int number;
+    int i;
 
-    a = 421;
-    b = 4;
+    number = 3;
+    i = 0;
 
-    printf("%d\n", a - b);
-    printf("%d\n", a + b);
-    printf("%d\n", a / b);
-    printf("%d\n", a * b);
+    while (i < number)
+    {
+        write(1, "Une phrase\n", 11);
+        i = i + 1;
+    }
 
     return 0;
 }

@@ -1,13 +1,19 @@
+
 #include <stdio.h>
 
 int main(void)
 {
     int number;
+    int i;
 
-    number = 420;
-    number = number + 1;
+    number = 5;
+    i = 0;
 
-    printf("%d", number);
+    while (i < number)
+    {
+        printf("%d\n", i);
+        i = i + 1;
+    }
 
     return 0;
 }
